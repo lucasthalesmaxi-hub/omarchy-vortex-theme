@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#070d18"/>
+    </linearGradient>
+    <linearGradient id="line1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#e879f9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <!-- flow lines, evoking streamlines around a body -->
+  <g fill="none" stroke="url(#line1)" stroke-width="2">
+    <path d="M 980 60 C 1180 60 1240 160 1360 140 S 1520 60 1600 80" opacity="0.35"/>
+    <path d="M 950 100 C 1150 100 1230 200 1355 180 S 1520 100 1600 120" opacity="0.30"/>
+    <path d="M 920 140 C 1120 140 1220 240 1350 220 S 1520 140 1600 160" opacity="0.24"/>
+    <path d="M 890 180 C 1090 180 1210 280 1345 260 S 1520 180 1600 200" opacity="0.18"/>
+    <path d="M 860 220 C 1060 220 1200 320 1340 300 S 1520 220 1600 240" opacity="0.12"/>
+  </g>
+
+  <text x="100" y="122" font-family="Liberation Sans" font-size="22" font-weight="bold" letter-spacing="7" fill="#5a7299">OMARCHY THEME · DARK</text>
+
+  <text x="100" y="262" font-family="Liberation Sans" font-size="132" font-weight="bold" fill="#f4f9ff">Vortex<tspan fill="#22d3ee">.</tspan></text>
+
+  <text x="100" y="326" font-family="Liberation Sans" font-size="30" fill="#c3d2e4">Aerodynamics in color — CFD contours, dye plumes &amp; shock diamonds.</text>
+
+  <!-- palette -->
+  <g font-family="Liberation Sans">
+    <text x="100" y="424" font-size="17" font-weight="bold" letter-spacing="3" fill="#5a7299">CORE PALETTE</text>
+
+    <g transform="translate(100,450)">
+      <rect width="157" height="130" rx="8" fill="#ff5470"/>
+      <text x="0" y="160" font-size="17" font-weight="bold" fill="#dbe7f3">RED</text>
+      <text x="0" y="186" font-size="17" fill="#5a7299">#FF5470</text>
+    </g>
+    <g transform="translate(279,450)">
+      <rect width="157" height="130" rx="8" fill="#ff8a3d"/>
+      <text x="0" y="160" font-size="17" font-weight="bold" fill="#dbe7f3">ORANGE</text>
+      <text x="0" y="186" font-size="17" fill="#5a7299">#FF8A3D</text>
+    </g>
+    <g transform="translate(458,450)">
+      <rect width="157" height="130" rx="8" fill="#ffd166"/>
+      <text x="0" y="160" font-size="17" font-weight="bold" fill="#dbe7f3">YELLOW</text>
+      <text x="0" y="186" font-size="17" fill="#5a7299">#FFD166</text>
+    </g>
+    <g transform="translate(637,450)">
+      <rect width="157" height="130" rx="8" fill="#4ade80"/>
+      <text x="0" y="160" font-size="17" font-weight="bold" fill="#dbe7f3">GREEN</text>
+      <text x="0" y="186" font-size="17" fill="#5a7299">#4ADE80</text>
+    </g>
+    <g transform="translate(816,450)">
+      <rect width="157" height="130" rx="8" fill="#22d3ee"/>
+      <text x="0" y="160" font-size="17" font-weight="bold" fill="#dbe7f3">CYAN</text>
+      <text x="0" y="186" font-size="17" fill="#5a7299">#22D3EE</text>
+    </g>
+    <g transform="translate(995,450)">
+      <rect width="157" height="130" rx="8" fill="#5b8dff"/>
+      <text x="0" y="160" font-size="17" font-weight="bold" fill="#dbe7f3">BLUE</text>
+      <text x="0" y="186" font-size="17" fill="#5a7299">#5B8DFF</text>
+    </g>
+    <g transform="translate(1174,450)">
+      <rect width="157" height="130" rx="8" fill="#e879f9"/>
+      <text x="0" y="160" font-size="17" font-weight="bold" fill="#dbe7f3">MAGENTA</text>
+      <text x="0" y="186" font-size="17" fill="#5a7299">#E879F9</text>
+    </g>
+    <g transform="translate(1353,450)">
+      <rect width="147" height="130" rx="8" fill="#dbe7f3"/>
+      <text x="0" y="160" font-size="17" font-weight="bold" fill="#dbe7f3">TEXT</text>
+      <text x="0" y="186" font-size="17" fill="#5a7299">#DBE7F3</text>
+    </g>
+
+    <text x="100" y="724" font-size="17" font-weight="bold" letter-spacing="3" fill="#5a7299">SURFACES</text>
+    <g transform="translate(100,746)">
+      <rect width="226" height="54" rx="6" fill="#0b1220" stroke="#1e3550"/>
+      <text x="16" y="34" font-size="17" fill="#dbe7f3">background</text>
+      <text x="226" y="34" text-anchor="end" font-size="15" fill="#5a7299">#0B1220</text>
+    </g>
+    <g transform="translate(344,746)">
+      <rect width="226" height="54" rx="6" fill="#13203a"/>
+      <text x="16" y="34" font-size="17" fill="#dbe7f3">surface</text>
+      <text x="226" y="34" text-anchor="end" font-size="15" fill="#5a7299">#13203A</text>
+    </g>
+    <g transform="translate(588,746)">
+      <rect width="226" height="54" rx="6" fill="#1e3550"/>
+      <text x="16" y="34" font-size="17" fill="#dbe7f3">selection</text>
+      <text x="226" y="34" text-anchor="end" font-size="15" fill="#5a7299">#1E3550</text>
+    </g>
+    <g transform="translate(832,746)">
+      <rect width="226" height="54" rx="6" fill="#22d3ee"/>
+      <text x="16" y="34" font-size="17" fill="#04080f">accent</text>
+      <text x="226" y="34" text-anchor="end" font-size="15" fill="#04080f">#22D3EE</text>
+    </g>
+  </g>
+
+  <text x="1500" y="866" text-anchor="end" font-family="Liberation Mono" font-size="19" fill="#41577a">omarchy theme install vortex</text>
+  <text x="100" y="866" font-family="Liberation Sans" font-size="19" fill="#41577a">Vortex · a theme by lucasthalesmaxi-hub</text>
+</svg>
